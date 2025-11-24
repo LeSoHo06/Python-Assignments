@@ -1,0 +1,9 @@
+EmployeeID	Name	Department	Role	Salary	RemoteWorker
+1001	"John Doe"	"Engineering"	"Software Engineer"	85000	true
+1002	"Jane Smith"	"Marketing"	"Marketing Specialist"	62000	false
+1003	"Michael Brown"	"Sales"	"Sales Executive"	72000	true
+1004	"Emily Davis"	"Human Resources"	""	78000	false
+1005	"Chris Taylor"	"Engineering"	"DevOps
+Engineer"	90000	true
+1006	"Sarah Johnson"	"Finance"	"Financial Analyst"	67000	false
+1007	"David Wilson"	""	"Account Manager"	74000	true
